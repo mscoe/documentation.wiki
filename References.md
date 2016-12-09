@@ -7,14 +7,13 @@
 ### Microsoft Azure Service fabric
 * [Azure Service Fabric](https://azure.microsoft.com/en-in/services/service-fabric/)
 * [Overview of Azure Service Fabric](https://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-overview)
-* [https://msdn.microsoft.com/en-us/magazine/mt595752.aspx](https://msdn.microsoft.com/en-us/magazine/mt595752.aspx)
-
-### Typescript
+* [Microsoft Azure - Azure Service Fabric and the Microservices Architecture](https://msdn.microsoft.com/en-us/magazine/mt595752.aspx)
 
 ### Chat bot
 * [https://aka.ms/botarchitecture](https://aka.ms/botarchitecture)
 * [https://dev.botframework.com/](https://dev.botframework.com/)
 * [https://www.microsoft.com/cognitive-services/en-us/language-understanding-intelligent-service-luis](https://www.microsoft.com/cognitive-services/en-us/language-understanding-intelligent-service-luis)
 
+### Typescript
 
 ### C# 7.0
