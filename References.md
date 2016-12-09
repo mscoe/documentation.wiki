@@ -5,6 +5,9 @@
 * [GitHub repository](https://github.com/aspnet)
 
 ### Microsoft Azure Service fabric
+* [Azure Service Fabric](https://azure.microsoft.com/en-in/services/service-fabric/)
+* [Overview of Azure Service Fabric](https://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-overview)
+* [https://msdn.microsoft.com/en-us/magazine/mt595752.aspx](https://msdn.microsoft.com/en-us/magazine/mt595752.aspx)
 
 ### Typescript
 
