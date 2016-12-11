@@ -15,5 +15,9 @@
 * [https://www.microsoft.com/cognitive-services/en-us/language-understanding-intelligent-service-luis](https://www.microsoft.com/cognitive-services/en-us/language-understanding-intelligent-service-luis)
 
 ### Typescript
+* [https://www.typescriptlang.org/](https://www.typescriptlang.org/)
+* [https://channel9.msdn.com/Blogs/BeLux-Developer/TypeScript](https://channel9.msdn.com/Blogs/BeLux-Developer/TypeScript)
 
 ### C# 7.0
+* [https://blogs.msdn.microsoft.com/dotnet/2016/08/24/whats-new-in-csharp-7-0/] (https://blogs.msdn.microsoft.com/dotnet/2016/08/24/whats-new-in-csharp-7-0/)
+* [https://blogs.msdn.microsoft.com/visualstudio/2016/08/22/visual-studio-15-preview-4/](https://blogs.msdn.microsoft.com/visualstudio/2016/08/22/visual-studio-15-preview-4/)
