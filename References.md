@@ -10,14 +10,14 @@
 * [Microsoft Azure - Azure Service Fabric and the Microservices Architecture](https://msdn.microsoft.com/en-us/magazine/mt595752.aspx)
 
 ### Chat bot
-* [https://aka.ms/botarchitecture](https://aka.ms/botarchitecture)
-* [https://dev.botframework.com/](https://dev.botframework.com/)
-* [https://www.microsoft.com/cognitive-services/en-us/language-understanding-intelligent-service-luis](https://www.microsoft.com/cognitive-services/en-us/language-understanding-intelligent-service-luis)
+* [Bot architecture](https://aka.ms/botarchitecture)
+* [Bot framework](https://dev.botframework.com/)
+* [LUIS cognitive service](https://www.microsoft.com/cognitive-services/en-us/language-understanding-intelligent-service-luis)
 
 ### Typescript
-* [https://www.typescriptlang.org/](https://www.typescriptlang.org/)
-* [https://channel9.msdn.com/Blogs/BeLux-Developer/TypeScript](https://channel9.msdn.com/Blogs/BeLux-Developer/TypeScript)
+* [Official site](https://www.typescriptlang.org/)
+* [Introduction to TypeScript](https://channel9.msdn.com/Blogs/BeLux-Developer/TypeScript)
 
 ### C# 7.0
-* [https://blogs.msdn.microsoft.com/dotnet/2016/08/24/whats-new-in-csharp-7-0/] (https://blogs.msdn.microsoft.com/dotnet/2016/08/24/whats-new-in-csharp-7-0/)
-* [https://blogs.msdn.microsoft.com/visualstudio/2016/08/22/visual-studio-15-preview-4/](https://blogs.msdn.microsoft.com/visualstudio/2016/08/22/visual-studio-15-preview-4/)
+* [What's new in C# 7.0] (https://blogs.msdn.microsoft.com/dotnet/2016/08/24/whats-new-in-csharp-7-0/)
+* [Visual Studio “15” Preview 4](https://blogs.msdn.microsoft.com/visualstudio/2016/08/22/visual-studio-15-preview-4/)
