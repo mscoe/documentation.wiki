@@ -7,7 +7,7 @@
 ### Microsoft Azure Service fabric
 * [Azure Service Fabric](https://azure.microsoft.com/en-in/services/service-fabric/)
 * [Overview of Azure Service Fabric](https://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-overview)
-* [Microsoft Azure - Azure Service Fabric and the Microservices Architecture](https://msdn.microsoft.com/en-us/magazine/mt595752.aspx)
+* [Azure Service Fabric and the Microservices Architecture](https://msdn.microsoft.com/en-us/magazine/mt595752.aspx)
 
 ### Chat bot
 * [Bot architecture](https://aka.ms/botarchitecture)
