@@ -28,5 +28,5 @@
 * [Virtual Reality Development](https://docs.unrealengine.com/latest/INT/Platforms/VR/)
 * [Vuforia developer portal](https://developer.vuforia.com/)
 * [Microsoft Holographic Academy](https://developer.microsoft.com/en-us/windows/holographic/academy)
-* [Google VR](https://developers.google.com/vr/)
+* [Google VR](https://vr.google.com/)
 
