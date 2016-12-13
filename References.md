@@ -21,3 +21,12 @@
 ### C# 7.0
 * [What's new in C# 7.0] (https://blogs.msdn.microsoft.com/dotnet/2016/08/24/whats-new-in-csharp-7-0/)
 * [Visual Studio “15” Preview 4](https://blogs.msdn.microsoft.com/visualstudio/2016/08/22/visual-studio-15-preview-4/)
+
+
+### VR, AR & MR
+* [Unity-Getting Started with VR Development](https://unity3d.com/learn/tutorials/topics/virtual-reality/getting-started-vr-development)
+* [Virtual Reality Development](https://docs.unrealengine.com/latest/INT/Platforms/VR/)
+* [Vuforia developer portal](https://developer.vuforia.com/)
+* [Microsoft Holographic Academy](https://developer.microsoft.com/en-us/windows/holographic/academy)
+* [Google VR](https://developers.google.com/vr/)
+
